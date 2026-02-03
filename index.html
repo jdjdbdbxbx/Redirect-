@@ -1,16 +1,22 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
   <script>
-    const url = new URL(window.location.href);
-    const to = url.searchParams.get("to");
+    // Current URL se "to" parameter lete hain
+    const params = new URLSearchParams(window.location.search);
+    const to = params.get("to");
 
     if (to) {
+      // Redirect kar do
       window.location.replace(to);
     } else {
-      document.body.innerText = "No redirect URL found.";
+      // Agar "to" parameter nahi mila
+      document.body.innerText = "No redirect URL found. Please provide ?to=yourURL";
     }
   </script>
 </head>
-<body></body>
+<body>
+</body>
 </html>
