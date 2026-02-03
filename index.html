@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    const url = new URL(window.location.href);
+    const to = url.searchParams.get("to");
+
+    if (to) {
+      window.location.replace(to);
+    } else {
+      document.body.innerText = "No redirect URL found.";
+    }
+  </script>
+</head>
+<body></body>
+</html>
